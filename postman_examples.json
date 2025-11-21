@@ -1,0 +1,44 @@
+{
+  "info": {
+    "name": "Eclipse Hotel Examples"
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "http://localhost:8080/api/customers",
+      "body": {
+        "name": "Maria",
+        "email": "maria@example.com",
+        "address": {
+          "zipCode": "01001-000",
+          "street": "Rua A",
+          "neighborhood": "Centro",
+          "state": "SP"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "url": "http://localhost:8080/api/rooms",
+      "body": {
+        "number": "201",
+        "description": "Deluxe",
+        "price": "350.00"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "http://localhost:8080/api/reservations",
+      "body": {
+        "customer": {
+          "id": 1
+        },
+        "room": {
+          "id": 1
+        },
+        "checkIn": "2025-11-20",
+        "checkOut": "2025-11-22"
+      }
+    }
+  ]
+}
